@@ -1,0 +1,90 @@
+# ChatGPT Prompt for Complete Algorithms Course Generation
+
+Copy and paste this prompt into ChatGPT to generate your complete algorithms course:
+
+---
+
+## PROMPT START ##
+
+I need you to create a comprehensive "Master Algorithms" programming course with the following specifications:
+
+### COURSE STRUCTURE:
+Create 12 episodes covering these 6 main modules:
+1. **Data Structures** (Episodes 1-2)
+2. **Search Algorithms** (Episodes 3-4) 
+3. **Sorting Algorithms** (Episodes 5-6)
+4. **Dynamic Programming** (Episodes 7-8)
+5. **Graph Algorithms** (Episodes 9-10)
+6. **Optimization Techniques** (Episodes 11-12)
+
+### FOR EACH EPISODE, PROVIDE:
+
+**1. Episode Title & Description:**
+- Clear, engaging title
+- 2-3 sentence description
+- Difficulty level (Beginner/Intermediate/Advanced)
+- Estimated duration (15-25 minutes)
+
+**2. Learning Objectives:**
+- 3-5 specific learning goals
+- What students will be able to do after watching
+
+**3. Core Content:**
+- Main algorithm/concept explanation
+- Step-by-step implementation
+- Code examples in Python
+- Time and space complexity analysis
+- Real-world applications
+
+**4. Visual Elements Needed:**
+- Diagram descriptions for animations
+- Flowchart steps
+- Data structure visualizations
+- Algorithm process illustrations
+
+**5. Practice Problems:**
+- 2-3 coding challenges
+- Solutions with explanations
+- Edge cases to consider
+
+**6. Key Talking Points:**
+- Script outline for the video
+- Common mistakes to avoid
+- Tips and best practices
+- Interview preparation notes
+
+### ADDITIONAL REQUIREMENTS:
+
+**Target Audience:** Programming beginners with basic Python knowledge
+**Course Goal:** Prepare students for technical interviews and real-world problem-solving
+**Teaching Style:** Practical, hands-on, with visual explanations
+
+### DELIVERABLES:
+1. Complete 12-episode course outline
+2. Detailed content for each episode
+3. Code repository structure suggestion
+4. Assessment/quiz ideas for each module
+5. Final project proposal that combines multiple concepts
+
+### SPECIAL FOCUS:
+- Include both theoretical understanding and practical implementation
+- Emphasize problem-solving strategies
+- Connect algorithms to real-world scenarios
+- Provide interview-ready examples and explanations
+
+Please organize this in a structured format that I can easily follow to create the video content and supporting materials.
+
+## PROMPT END ##
+
+---
+
+### USAGE INSTRUCTIONS:
+1. Copy the entire prompt above
+2. Paste it into ChatGPT
+3. Review the generated course content
+4. Use the content to create your videos
+5. Generate individual episode thumbnails using the thumbnail_generator.py script
+
+### BONUS PROMPT (for additional materials):
+After getting the main course, ask ChatGPT:
+"Generate social media posts, blog articles, and promotional materials for this algorithms course to help with marketing and student engagement."
